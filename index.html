@@ -284,15 +284,18 @@ img{display:block}
 .dc-no:empty{display:none}
 
 /* ---------- 問題まわり ---------- */
-.qhead{flex:0 0 auto;display:flex;align-items:center;gap:.6rem;background:#fff;border:1px solid var(--line);
-  border-radius:10px;padding:.42rem .8rem}
+.qhead{flex:0 0 auto;display:flex;flex-wrap:wrap;align-items:center;gap:.5rem .6rem;background:#fff;border:1px solid var(--line);
+  border-radius:12px;padding:.5rem .8rem .6rem}
 .qhead .badge{background:var(--accent);color:#fff;font-family:"Zen Maru Gothic",sans-serif;font-weight:700;
-  font-size:.82rem;border-radius:6px;padding:.18em .7em;flex:0 0 auto}
-.qhead p{font-family:"Zen Maru Gothic",sans-serif;font-weight:700;font-size:1.08rem;line-height:1.35}
-.qhead .cnt{margin-left:auto;font-size:.88rem;color:var(--ink-2);font-weight:700;white-space:nowrap}
-.steps{display:flex;gap:.25rem;flex:0 0 auto}
-.steps button{font:inherit;font-family:"Zen Maru Gothic",sans-serif;font-weight:700;font-size:.9rem;cursor:pointer;
-  border:2px solid var(--line);background:#fff;color:var(--ink-2);border-radius:8px;padding:.1rem .6rem}
+  font-size:1rem;border-radius:7px;padding:.3em .8em;flex:0 0 auto}
+/* 問題の文：2だんめに、左に青い線のある帯で大きく出す */
+.qhead p{order:9;flex:1 1 100%;font-family:"Zen Maru Gothic",sans-serif;font-weight:700;font-size:1.6rem;line-height:1.45;
+  letter-spacing:.06em;background:#EAF1F8;border-left:.4rem solid var(--accent);border-radius:8px;padding:.35rem 1rem;
+  display:flex;align-items:center;box-sizing:border-box}
+.qhead .cnt{margin-left:auto;font-size:1.05rem;color:var(--ink-2);font-weight:700;white-space:nowrap}
+.steps{display:flex;gap:.35rem;flex:0 0 auto}
+.steps button{font:inherit;font-family:"Zen Maru Gothic",sans-serif;font-weight:700;font-size:1.05rem;cursor:pointer;
+  border:2px solid var(--line);background:#fff;color:var(--ink-2);border-radius:10px;padding:.2rem .7rem}
 .steps button.on{border-color:var(--accent);background:var(--accent);color:#fff}
 .steps button.cleared{border-color:var(--red);color:var(--red)}
 .steps button.on.cleared{background:var(--red);border-color:var(--red);color:#fff}
@@ -675,6 +678,7 @@ img{display:block}
   .ch .mk{width:2.1rem;height:2.1rem}
   .qhead{flex-wrap:wrap;gap:.3rem .5rem}
   .qhead .cnt{margin-left:auto}
+  .qhead p{font-size:1.2rem;padding:.3rem .7rem}
   .fs{font-size:1.45rem;line-height:1.9}
   .bank button{padding:.3em .9em;font-size:1.25rem}
   .circleq .fs3{font-size:1.45rem}
@@ -717,7 +721,7 @@ input,textarea,select{font-size:max(16px,1em)}  /* 文字を打つ部品を足�
 /* (C) フォントを読みこむまで、画面を出さない（さいだい3秒） */
 html.fwait .app{visibility:hidden}
 @media (max-width:600px){
-  .qhead p{flex:0 1 auto}
+  .qhead p{flex:1 1 100%}
   .qhead .cnt{min-width:4.5em}
 }
 </style>
